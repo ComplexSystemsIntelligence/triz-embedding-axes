@@ -1,0 +1,332 @@
+{
+ "gemini001_A": {
+  "subset_median": 0.6232979933389715,
+  "subset_q05": 0.3736671470067134,
+  "subset_frac_pos": 1.0,
+  "card_rho": 0.44207363424333435,
+  "card_p": 2.3298617023307967e-16,
+  "r2_full": 0.835822004519434,
+  "r2_unique": {
+   "concept": 0.37486198697303696,
+   "app": 0.17984709125709952,
+   "duty": 0.029902392524459698,
+   "style": 0.15703090178593726,
+   "focus": 0.000309070529396438
+  },
+  "duty": {
+   "D1": 0.223,
+   "D2": -0.024,
+   "D3": -0.199
+  },
+  "app": {
+   "CE": 0.737,
+   "EV": -0.315,
+   "GRID": -0.53,
+   "TOOLS": 0.693,
+   "UPS": -0.364
+  },
+  "tfidf_hi": [
+   "pouch",
+   "battery",
+   "device",
+   "portable",
+   "lithium-polymer",
+   "lithium",
+   "lithium-ion",
+   "high-power",
+   "voltages pack",
+   "electronics",
+   "consumer electronics",
+   "consumer"
+  ],
+  "tfidf_lo": [
+   "electrolyte",
+   "steel",
+   "terminal",
+   "maintenance periodic",
+   "notes requires",
+   "chloride",
+   "sodium-nickel",
+   "sodium-nickel chloride",
+   "resistance",
+   "internal resistance",
+   "terminal torque",
+   "operating"
+  ]
+ },
+ "gemini001_B": {
+  "subset_median": 0.6167915115069781,
+  "subset_q05": 0.44056536536212726,
+  "subset_frac_pos": 1.0,
+  "card_rho": 0.42021603794222834,
+  "card_p": 8.858595393483738e-15,
+  "r2_full": 0.8473428342651433,
+  "r2_unique": {
+   "concept": 0.09184302684817525,
+   "app": 0.1782910489822619,
+   "duty": 0.20023720612723206,
+   "style": 0.05937311067130224,
+   "focus": 0.0068375934006584815
+  },
+  "duty": {
+   "D1": -0.497,
+   "D2": -0.09,
+   "D3": 0.588
+  },
+  "app": {
+   "CE": -0.879,
+   "EV": -0.371,
+   "GRID": 0.996,
+   "TOOLS": -0.24,
+   "UPS": 1.017
+  },
+  "tfidf_hi": [
+   "float",
+   "backup",
+   "stationary",
+   "terminal",
+   "stationary energy",
+   "steel",
+   "backup power",
+   "grid-scale",
+   "iron phosphate",
+   "lithium iron",
+   "phosphate",
+   "iron"
+  ],
+  "tfidf_lo": [
+   "pouch",
+   "devices",
+   "consumer",
+   "profile repeated",
+   "high-current",
+   "consumer electronics",
+   "electronics",
+   "repeated high-current",
+   "repeated",
+   "bursts",
+   "devices duty",
+   "format cylindrical"
+  ]
+ },
+ "gemini2_A": {
+  "subset_median": 0.8227533512074423,
+  "subset_q05": 0.6731618328060892,
+  "subset_frac_pos": 1.0,
+  "card_rho": 0.625332284414254,
+  "card_p": 2.943499536843718e-35,
+  "r2_full": 0.734802242776764,
+  "r2_unique": {
+   "concept": 0.5080984570057592,
+   "app": 0.14519293875038009,
+   "duty": 0.04111807245948307,
+   "style": 0.030881290498145253,
+   "focus": 0.008067969785136575
+  },
+  "duty": {
+   "D1": 0.165,
+   "D2": 0.12,
+   "D3": -0.286
+  },
+  "app": {
+   "CE": 0.587,
+   "EV": -0.3,
+   "GRID": -0.178,
+   "TOOLS": 0.467,
+   "UPS": -0.317
+  },
+  "tfidf_hi": [
+   "lithium",
+   "lithium-ion",
+   "chemistry lithium",
+   "nickel",
+   "oxide",
+   "lithium nickel",
+   "cobalt",
+   "user",
+   "constant-current constant-voltage",
+   "integrated",
+   "device",
+   "manganese"
+  ],
+  "tfidf_lo": [
+   "terminal",
+   "maintenance periodic",
+   "steel",
+   "terminal torque",
+   "electrolyte",
+   "chemistry valve-regulated",
+   "torque",
+   "lead-acid",
+   "valve-regulated",
+   "valve-regulated lead-acid",
+   "float",
+   "convection"
+  ]
+ },
+ "gemini2_B": {
+  "subset_median": 0.755254912049361,
+  "subset_q05": 0.6293790933744675,
+  "subset_frac_pos": 1.0,
+  "card_rho": 0.5018986939652346,
+  "card_p": 2.5989148089415627e-21,
+  "r2_full": 0.7826771707635058,
+  "r2_unique": {
+   "concept": 0.07393165152716652,
+   "app": 0.1543897868736256,
+   "duty": 0.024656606803350578,
+   "style": 0.19936969006499106,
+   "focus": 0.03550052771596479
+  },
+  "duty": {
+   "D1": -0.202,
+   "D2": 0.02,
+   "D3": 0.181
+  },
+  "app": {
+   "CE": -1.148,
+   "EV": -0.056,
+   "GRID": 0.787,
+   "TOOLS": -0.339,
+   "UPS": 0.912
+  },
+  "tfidf_hi": [
+   "robust",
+   "lithium iron",
+   "iron",
+   "phosphate",
+   "iron phosphate",
+   "stationary",
+   "steel",
+   "temperatures",
+   "maintain",
+   "battery",
+   "backup power",
+   "lfp lithium-ion"
+  ],
+  "tfidf_lo": [
+   "consumer",
+   "consumer electronics",
+   "devices",
+   "electronics",
+   "devices duty",
+   "management passive",
+   "application consumer",
+   "current",
+   "profile",
+   "format cylindrical",
+   "format",
+   "cell format"
+  ]
+ },
+ "mpnet_A": {
+  "subset_median": 0.30229952676940114,
+  "subset_q05": -0.36275943212328127,
+  "subset_frac_pos": 0.7275,
+  "card_rho": 0.29414950568255943,
+  "card_p": 1.2071884179410375e-07,
+  "r2_full": 0.7132766125923218,
+  "r2_unique": {
+   "concept": 0.40162479032348275,
+   "app": 0.16620364765459605,
+   "duty": 0.016932499108422316,
+   "style": 0.14266134603267533,
+   "focus": 0.01923846222831571
+  },
+  "duty": {
+   "D1": -0.072,
+   "D2": 0.183,
+   "D3": -0.11
+  },
+  "app": {
+   "CE": 0.465,
+   "EV": -0.471,
+   "GRID": 0.216,
+   "TOOLS": 0.284,
+   "UPS": 0.023
+  },
+  "tfidf_hi": [
+   "battery",
+   "iron",
+   "phosphate",
+   "iron phosphate",
+   "lithium iron",
+   "lithium",
+   "device",
+   "lithium-ion",
+   "pouch",
+   "lfp",
+   "lfp lithium-ion",
+   "phosphate lfp"
+  ],
+  "tfidf_lo": [
+   "application electric",
+   "forklifts duty",
+   "hydride",
+   "nickel-metal",
+   "nickel-metal hydride",
+   "vehicle",
+   "maintenance periodic",
+   "vehicle traction",
+   "electric vehicle",
+   "format cylindrical",
+   "forklifts",
+   "buses"
+  ]
+ },
+ "mpnet_B": {
+  "subset_median": 0.38392124695842517,
+  "subset_q05": -0.23947874502898486,
+  "subset_frac_pos": 0.775,
+  "card_rho": 0.26661301528005255,
+  "card_p": 1.777800551554297e-06,
+  "r2_full": 0.5812024532627279,
+  "r2_unique": {
+   "concept": 0.14491929926479596,
+   "app": 0.0753450419174313,
+   "duty": 0.017448953021143798,
+   "style": 0.01687812109580822,
+   "focus": 0.1927256337315909
+  },
+  "duty": {
+   "D1": -0.015,
+   "D2": -0.154,
+   "D3": 0.169
+  },
+  "app": {
+   "CE": -0.738,
+   "EV": -0.279,
+   "GRID": 0.528,
+   "TOOLS": 0.237,
+   "UPS": 0.54
+  },
+  "tfidf_hi": [
+   "steel",
+   "power",
+   "mechanical",
+   "enclosure",
+   "heavy-duty",
+   "power supply",
+   "structural",
+   "uninterruptible",
+   "uninterruptible power",
+   "stationary",
+   "convection",
+   "backup power"
+  ],
+  "tfidf_lo": [
+   "nickel-metal",
+   "nickel-metal hydride",
+   "hydride",
+   "battery",
+   "pouch",
+   "consumer",
+   "chemistry nickel-metal",
+   "consumer electronics",
+   "electronics",
+   "termination",
+   "battery utilizes",
+   "battery management"
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+chemistry,specific_energy_Wh_per_kg_low,specific_energy_Wh_per_kg_high,cycle_life_low,cycle_life_high,source_bibkey,where_in_source,note
+VRLA lead-acid,30,50,500,1000,fan2020grid,Table 2 (journal p. 102); text p. 95,Full text read. Values are for lead-acid in general; text p. 95 lists VRLA among sealed designs but gives no VRLA-specific figures.
+NiCd,50,75,2000,2500,fan2020grid,Table 2 (p. 102); text p. 97,Full text read.
+NiMH,40,110,300,500,fan2020grid,Table 2 (p. 102); text p. 97 gives 40-110 Wh/kg,Full text read. The cycle-life range (300-500) is low compared with the qualitative statement in yi2024nickel.
+NiMH,,,,,yi2024nickel,Table 1 (PDF p. 14),Full text read. Qualitative only: NiMH cycle life is given as 'thousands of cycles' (vs. Ni(OH)2 hybrid supercapacitors). Conflicts with the 300-500 cycles in fan2020grid; the NiMH robustness label should not rest on one number.
+Li-polymer,150,200,,,jaguemont2025lipo,"Section 1, p. 1","Full text read, but the value is a secondary statement citing Galos et al. (2021). No openable source gave a Li-polymer cycle life; the generic Li-ion figure (>1000 cycles, fan2020grid Table 2) is the closest available proxy."
+ZEBRA NaNiCl2,95,120,,,leonardi2023sodium,p. 3 (practical tubular cell); p. 2 gives 100-120 Wh/kg citing their ref. [13],Full text read. Theoretical value is 788 Wh/kg (p. 3). Historical NiCl2/Ni cell design: >2000 cycles (p. 20).
+ZEBRA NaNiCl2,,,4500,,bignucolo2017nanicl2,"Section 2 bullet list, p. 6; Section 5.3, p. 20 ('typically set at 4500 cycles for the NaNiCl2 technology')","Full text read. Given as 'at least 4500 cycles @ 80% DoD' plus a 15-year calendar life for a commercial NaNiCl2 storage product. This is a lower bound, so the high value is left blank."
+LFP,80,150,,,durmus2020side,"Table 1, p. 6 (cell level, LiFePO4/graphite)",Full text read.
+LFP,,,2000,,salgado2021trends,"Table 1, p. 4","Full text read, but the table cites Battery University (BU-301a), a non-peer-reviewed source. Reported as '>2000'. Footnote: cycle life strongly depends on application."
+LFP,,,6000,,hesse2017grid,"Table 3, p. 6 (Murata US26650FTC1 data sheet, >6000 FEC to 80% SOH); Table 2 (qualitative)","Full text read. Single-cell data sheet value, lower bound. Table 2 rates LFP:C cycle life '+' vs. NMC:C and NCA:C '-' and energy density '-' vs. NMC '+' and NCA '++'."
+NMC,150,220,,,durmus2020side,"Table 1, p. 6 (LiNi1/3Mn1/3Co1/3O2/graphite)",Full text read. NMC111; Ni-rich grades are higher.
+NMC,,,1000,2000,salgado2021trends,"Table 1, p. 4",Full text read; the table's source is Battery University (non-peer-reviewed).
+NMC,,,5000,,hesse2017grid,"Table 3, p. 6 (Samsung SDI94Ah stationary cell, >5000 FEC to 80% SOH); Table 2 (qualitative)","Full text read. Single-cell data sheet value (stationary-optimised cell), lower bound."
+NCA,150,300,,,durmus2020side,"Table 1, p. 6 (LiNi0.8Co0.15Al0.05O2/graphite)",Full text read.
+NCA,,,500,500,salgado2021trends,"Table 1, p. 4",Full text read; Battery University is the underlying source. Single value (500).
+NCA,,,320,320,hesse2017grid,"Table 3, p. 6 (Panasonic NCR18650B data sheet, 320 FEC to 80% SOH); Table 2 (qualitative)",Full text read. Single high-energy consumer cell.
+LCO,160,210,,,durmus2020side,"Table 1, p. 6 (LiCoO2/graphite)",Full text read.
+LCO,,,500,1000,salgado2021trends,"Table 1, p. 4",Full text read; Battery University is the underlying source.
+LCO,,,,,miao2019liion,"Section 2.1.1, p. 5","Full text read. Qualitative only: high energy density, poor thermal stability, used in personal electronics."
+LMO,100,130,,,durmus2020side,"Table 1, p. 6 (LiMn2O4/graphite)",Full text read.
+LMO,,,300,700,salgado2021trends,"Table 1, p. 4",Full text read; Battery University is the underlying source. The footnote notes one LMO cell (Yuasa LEV50) retains 80% capacity after 5500 cycles.
+LMO,,,,,miao2019liion,"Section 2.1.3, p. 5",Full text read. Qualitative only: about 33% lower capacity and a shorter life span than LCO.
+Li-ion (generic reference),100,250,1000,,fan2020grid,Table 2 (p. 102),"Full text read. Generic Li-ion row ('>1000' cycles), useful as an envelope for the subtype rows and as a proxy for Li-polymer cycle life."

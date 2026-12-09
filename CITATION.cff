@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Recovering TRIZ trade-off parameters from text embeddings: code and data"
+authors:
+  - family-names: Abonyi
+    given-names: János
+    affiliation: "HUN-REN–PE Complex Systems Monitoring Research Group, University of Pannonia"
+license: MIT
+repository-code: "https://github.com/ComplexSystemsIntelligence/triz-embedding-axes"
+keywords: [TRIZ, text embeddings, interpretability, battery technologies, permutation tests]
