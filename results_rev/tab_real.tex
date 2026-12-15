@@ -1,0 +1,12 @@
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Specific-energy axis} & \multicolumn{2}{c}{Robustness axis} & Valence axis \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-6}
+Encoder & text & names masked & text & names masked & vs.\ $A$ \\
+\midrule
+gemini-embedding-001 & \textbf{0.72}$^{\dagger}$ & \textbf{0.69} & 0.18 & 0.32 & \textbf{0.36} \\
+gemini-embedding-2 & \textbf{0.72} & \textbf{0.70}$^{\dagger}$ & \textbf{0.42} & \textbf{0.37} & \textbf{0.54} \\
+all-mpnet-base-v2 & \textbf{0.37} & \textbf{0.36} & $-$0.01 & $-$0.05 & 0.34 \\
+Qwen3-Embedding-0.6B & \textbf{0.37} & 0.15 & 0.01 & 0.16 & \textbf{0.40} \\
+\bottomrule
+\end{tabular}

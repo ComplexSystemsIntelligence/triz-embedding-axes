@@ -1,0 +1,75 @@
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{1.9cm}cc>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{3.7cm}>{\raggedright\arraybackslash}p{1.8cm}@{}}
+\caption{Source-level evidence behind the labels of Table~\ref{tab:labels}. Values as reported by each source (Wh\,kg$^{-1}$ and cycles); the locator gives the table, figure or section used. A single value with no range denotes a point estimate or a lower bound as stated by the source.}\label{tab:evidence}\\
+\toprule
+Chemistry & Wh\,kg$^{-1}$ & Cycles & Source & Locator and note & Value type \\
+\midrule
+\endfirsthead
+\toprule
+Chemistry & Wh\,kg$^{-1}$ & Cycles & Source & Locator and note & Value type \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+VRLA lead-acid & 30--50 & 500--1000 & \cite{fan2020grid} & Table 2 (journal p. 102); text p. 95; Values are for lead-acid in general; text p. 95 lists VRLA among sealed designs but gives no VRLA-specific figures. & secondary \\
+NiCd & 50--75 & 2000--2500 & \cite{fan2020grid} & Table 2 (p. 102); text p. 97 & secondary \\
+NiMH & 40--110 & 300--500 & \cite{fan2020grid} & Table 2 (p. 102); text p. 97 gives 40-110 Wh/\allowbreak kg; The cycle-life range (300-500) is low compared with the qualitative statement in yi2024nickel. & secondary \\
+NiMH & -- & -- & \cite{yi2024nickel} & Table 1 (PDF p. 14); Qualitative only: NiMH cycle life is given as 'thousands of cycles' (vs. Ni(OH)2 hybrid supercapacitors). Conflicts with the 300-500 cycles in\ldots & secondary \\
+Li-polymer & 150--200 & -- & \cite{jaguemont2025lipo} & Section 1, p. 1; (2021). No openable source gave a Li-polymer cycle life; the generic Li-ion figure (>1000 cycles, fan2020grid Table 2) is the closest available proxy. & secondary \\
+ZEBRA NaNiCl2 & 95--120 & -- & \cite{leonardi2023sodium} & p. 3 (practical tubular cell); p. 2 gives 100-120 Wh/\allowbreak kg citing their ref. [13]; Theoretical value is 788 Wh/\allowbreak kg (p. 3). Historical\ldots & secondary \\
+ZEBRA NaNiCl2 & -- & 4500 & \cite{bignucolo2017nanicl2} & Section 2 bullet list, p. 6; Section 5.3, p. 20 ('typically set at 4500 cycles for the NaNiCl2 technology'); Given as 'at least 4500 cycles @ 80\% DoD' plus a 15-year\ldots & data-sheet \\
+LFP & 80--150 & -- & \cite{durmus2020side} & Table 1, p. 6 (cell level, LiFePO4/\allowbreak graphite) & secondary \\
+LFP & -- & 2000 & \cite{salgado2021trends} & Table 1, p. 4; Reported as '>2000'. Footnote: cycle life strongly depends on application. & secondary \\
+LFP & -- & 6000 & \cite{hesse2017grid} & Table 3, p. 6 (Murata US26650FTC1 data sheet, >6000 FEC to 80\% SOH); Table 2 (qualitative); Single-cell data sheet value, lower bound. Table 2 rates LFP:C cycle life\ldots & data-sheet \\
+NMC & 150--220 & -- & \cite{durmus2020side} & Table 1, p. 6 (LiNi1/\allowbreak 3Mn1/\allowbreak 3Co1/\allowbreak 3O2/\allowbreak graphite); NMC111; Ni-rich grades are higher. & secondary \\
+NMC & -- & 1000--2000 & \cite{salgado2021trends} & Table 1, p. 4; the table's source is Battery University (non-peer-reviewed). & secondary \\
+NMC & -- & 5000 & \cite{hesse2017grid} & Table 3, p. 6 (Samsung SDI94Ah stationary cell, >5000 FEC to 80\% SOH); Table 2 (qualitative); Single-cell data sheet value (stationary-optimised cell), lower bound. & data-sheet \\
+NCA & 150--300 & -- & \cite{durmus2020side} & Table 1, p. 6 (LiNi0.8Co0.15Al0.05O2/\allowbreak graphite) & secondary \\
+NCA & -- & 500 & \cite{salgado2021trends} & Table 1, p. 4; Battery University is the underlying source. Single value (500). & secondary \\
+NCA & -- & 320 & \cite{hesse2017grid} & Table 3, p. 6 (Panasonic NCR18650B data sheet, 320 FEC to 80\% SOH); Table 2 (qualitative); Single high-energy consumer cell. & data-sheet \\
+LCO & 160--210 & -- & \cite{durmus2020side} & Table 1, p. 6 (LiCoO2/\allowbreak graphite) & secondary \\
+LCO & -- & 500--1000 & \cite{salgado2021trends} & Table 1, p. 4; Battery University is the underlying source. & secondary \\
+LCO & -- & -- & \cite{miao2019liion} & Section 2.1.1, p. 5; Qualitative only: high energy density, poor thermal stability, used in personal electronics. & secondary \\
+LMO & 100--130 & -- & \cite{durmus2020side} & Table 1, p. 6 (LiMn2O4/\allowbreak graphite) & secondary \\
+LMO & -- & 300--700 & \cite{salgado2021trends} & Table 1, p. 4; Battery University is the underlying source. The footnote notes one LMO cell (Yuasa LEV50) retains 80\% capacity after 5500 cycles. & secondary \\
+LMO & -- & -- & \cite{miao2019liion} & Section 2.1.3, p. 5; Qualitative only: about 33\% lower capacity and a shorter life span than LCO. & secondary \\
+Li-ion (generic reference) & 100--250 & 1000 & \cite{fan2020grid} & Table 2 (p. 102); Generic Li-ion row ('>1000' cycles), useful as an envelope for the subtype rows and as a proxy for Li-polymer cycle life. & secondary \\
+PbC lead-carbon & 35--40 & 1500--2000 & \cite{yin2022leadcarbon} & Table 2, p. 22 (LCB vs. LIB comparison); Table footnote: cycle life tested at 80\% DoD; it varies with DoD, architecture and manufacturing. The same table gives LIB\ldots & secondary \\
+PbC lead-carbon & 30--41 & -- & \cite{lach2019carbon} & p. 6 (practical lead-acid 30-40 Wh/\allowbreak kg); p. 8 (Firefly OASIS battery with carbon-foam negative collectors, ca. 41 Wh/\allowbreak kg); Cycle life is given\ldots & secondary \\
+NiFe & 30 & 3000 & \cite{shukla2015electrochemical} & Table 1, p. 892; text p. 894; Text p. 894: 'typically 3000 cycles, corresponding to a calendar life of about 20 years'. Crossref lists the author as 'A.K. Shuklaa'\ldots & secondary \\
+NiFe & 19--55 & -- & \cite{abarro2023nickeliron} & p. 2 (commercial Ni-Fe 19-55 Wh/\allowbreak kg, citing their ref. [15]); pp. 2-3 (Edison cell 30 Wh/\allowbreak kg vs. theoretical 314 Wh/\allowbreak kg); Calendar\ldots & secondary \\
+NiFe & 30--60 & -- & \cite{hossain2020comprehensive} & Table 10, p. 46; Text p. 46 says only that Ni-Fe has 'a very long life cycle' (no number). & secondary \\
+NiZn & 80--100 & -- & \cite{hossain2020comprehensive} & Table 10, p. 46; text p. 46; Text: 'the Ni-Zn suffers from a very short life cycle' because of zinc dendrites and shape change. No openable peer-reviewed source gave\ldots & secondary \\
+NiZn & -- & -- & \cite{shukla2015electrochemical} & p. 894; Qualitative only: progress of Ni-Zn is 'hampered by the poor cyclability of the zinc anode'. & secondary \\
+ZnAir rechargeable zinc-air & 300--460 & 200--1100 & \cite{yadav2022zincair} & p. 19 (Zn-O2 cell: 300 Wh/\allowbreak kg, >200 cycles); p. 23 (solid-state zinc-air pouch cell from their ref. [83]: 460 Wh/\allowbreak kg\_cell, >1100 cycles at 70\%\ldots & demonstrated (lab prototype) \\
+ZnAir rechargeable zinc-air & -- & -- & \cite{durmus2020side} & p. 17; Qualitative only: electrically rechargeable Zn-air systems 'could not take off beyond the research level'; primary Zn-air is commercial (hearing aids, signal\ldots & secondary \\
+NaS & 150--240 & 2500 & \cite{fan2020grid} & Table 2, p. 102; text p. 98; Text: practical 150-240 Wh/\allowbreak kg (theoretical 760 Wh/\allowbreak kg), 'typically $\sim$2500 cycles'. Operating temperature\ldots & secondary \\
+NaS & 100--240 & 2500--4500 & \cite{hossain2020comprehensive} & Table 14, p. 74 (specific energy); Table 15, p. 75 (cycling times); Compilation table citing their ref. [26]. & secondary \\
+NaS & -- & 2500--4400 & \cite{aramendia2021vanadium} & Table 1, p. 3; 'Max cycles or lifetime' column. & secondary \\
+NaIon sodium-ion & 100--115 & -- & \cite{durmus2020side} & Table 1, p. 6; Cell level: NaxV2(PO4)Fy/\allowbreak hard carbon $\sim$100 Wh/\allowbreak kg; NaxTMO2/\allowbreak hard carbon $\sim$115 Wh/\allowbreak kg (2020 state). & secondary \\
+NaIon sodium-ion & 100--160 & 3000--6000 & \cite{li2023sodium} & p. 2 (CATL gen-1: 160 Wh/\allowbreak kg, 3000-6000 cycles depending on scenario; HiNa >145 Wh/\allowbreak kg cell, >4500 cycles at 83\% retention); p. 3 (Tiamat\ldots & secondary \\
+NaIon sodium-ion & 160--175 & -- & \cite{machin2026sodium} & Section 8.1, p. 23; CATL $\sim$160 Wh/\allowbreak kg (first generation, 2021) and $\sim$175 Wh/\allowbreak kg (Naxtra). The authors state that corporate announcements\ldots & secondary \\
+NaIon sodium-ion & 150--200 & 1000--3500 & \cite{hasselwander2023techno} & Table 2, p. 9 (Sodium-Ion column: literature 150-200 Wh/\allowbreak kg, 1000 cycles; expert interviews 2500-3500 cycles); Table 2 lists KPIs expected for 2030, not\ldots & projected \\
+VRFB vanadium redox flow & 10--50 & 12000--14000 & \cite{fan2020grid} & Table 2, p. 102; text p. 99; Basis of the Wh/\allowbreak kg value (electrolyte or full system) is not stated. & secondary \\
+VRFB vanadium redox flow & 15--25 & 12000--14000 & \cite{aramendia2021vanadium} & Table 2, p. 7 (V/\allowbreak V in H2SO4, specific energy for 80\% SOC range); Table 1, p. 3 (redox flow battery: 12,000-14,000 cycles); Specific energy is on an\ldots & secondary \\
+VRFB vanadium redox flow & 10--30 & 12000 & \cite{hossain2020comprehensive} & Table 14, p. 74; Table 15, p. 75 & secondary \\
+VRFB vanadium redox flow & -- & 10000--20000 & \cite{puleston2022vanadium} & p. 4 (text: 10,000-20,000 cycles; Table 2 on the same page gives 20,000); Section 4.3, p. 33 (10,000-15,000) & secondary \\
+VRFB vanadium redox flow & 15--25 & -- & \cite{olabi2023redox} & p. 16; 'specific energy and energy density typically ranging from 15 to 25 Wh/\allowbreak kg and 20 to 33 Wh/\allowbreak L' (electrolyte basis). & secondary \\
+ZnBr zinc-bromine flow & 75--85 & 2000 & \cite{fan2020grid} & Table 2, p. 102; Cycle life given as '>2000' (lower bound). Basis of the Wh/\allowbreak kg value not stated; it is well above other system-level estimates. & secondary \\
+ZnBr zinc-bromine flow & 30--80 & 1500--2000 & \cite{hossain2020comprehensive} & Table 14, p. 74; Table 15, p. 75 & secondary \\
+ZnBr zinc-bromine flow & -- & 2000 & \cite{puleston2022vanadium} & Table 2, p. 4 (zinc-bromine: 75 Wh/\allowbreak L, 2000 cycles); The review notes that zinc-bromine has a much shorter useful life than VRFB. & secondary \\
+LTO & 50--80 & 3000--7000 & \cite{salgado2021trends} & Table 4, p. 22; Table 4 ('Commercially available anodes') gives no reference; the values match Battery University. Not independent of the hossain2020comprehensive row. & secondary \\
+LTO & -- & 10000 & \cite{hesse2017grid} & Table 3, p. 6 (Toshiba SCiB titanate cell, MOX:LTO, 10,000 FEC to 80\% SOH); Single-cell data sheet value. & data-sheet \\
+LTO & 50--80 & 3000--7000 & \cite{hossain2020comprehensive} & Table 8, pp. 31-32 (Lithium Titanate column, citing their ref. [97]); Same values as salgado2021trends, probably the same underlying (Battery University) source; not\ldots & secondary \\
+LMFP & 210 & -- & \cite{nekahi2026lmfp} & p. 2; 'LMFP achieves $\sim$210 Wh/\allowbreak kg for a cell, $\sim$15\% more than LFP' (citing their refs. [10,11]). & secondary \\
+LMFP & -- & 450--500 & \cite{jung2025lmfp} & Table 2, p. 15 (LMFP/\allowbreak graphite full cells at 25 C: 89\% after 450 cycles, 78.4\% after 500 cycles, 85-95\% after 300 cycles); Test lengths of laboratory\ldots & demonstrated (lab full cells) \\
+LMFP & 200--250 & 5000 & \cite{hasselwander2023techno} & Table 2, p. 9 (LFP2030/\allowbreak LMFP2030 column: literature 200-250 and 210 Wh/\allowbreak kg; expert interviews 5000 cycles); 2030 projection; the column combines\ldots & projected \\
+NMC811 & 244--300 & 1250--1750 & \cite{hasselwander2023techno} & Table 1, pp. 6-7 (NMC-811 column: literature 244-300 Wh/\allowbreak kg; lifecycles 1250, 1500, 1750); Expert interviews in the same table: 240-340 and 260-280\ldots & secondary \\
+NMC811 & -- & -- & \cite{salgado2021trends} & p. 11; Qualitative only: microcracking and other degradation mechanisms explain 'the short cycle life of Ni-rich cathodes'. & secondary \\
+SiAnode silicon-anode Li-ion & 435 & 2000 & \cite{salgado2021trends} & Table 4, p. 22 (Silicon nanowire row: Amprius 435 Wh/\allowbreak kg; >2000 cycles); Table without reference. The 435 Wh/\allowbreak kg (Amprius cells) and '>2000'\ldots & secondary \\
+SiAnode silicon-anode Li-ion & 288--502 & 400 & \cite{saidi2025silicon} & p. 12 (Si-C full cell 288.4 Wh/\allowbreak kg; Si anode vs. NMC111 502 Wh/\allowbreak kg with 84\% retention after 400 cycles); p. 8 (433 Wh/\allowbreak kg vs.\ldots & demonstrated (lab full cells) \\
+LiS lithium-sulfur & 400--600 & 100--500 & \cite{meeks2026lithium} & Table 1, p. 3 (cell level, research prototypes; life cycle typically 100-500); p. 5 (prototype cells $\sim$400-500 Wh/\allowbreak kg); Prototype and research cells,\ldots & demonstrated (prototype) \\
+LiS lithium-sulfur & 400--590 & 100--800 & \cite{hasselwander2023techno} & Table 2, p. 9 (Lithium-Sulfur column: literature 400, 500, 590 Wh/\allowbreak kg; 100 cycles [their ref. 34]; expert estimate 800 cycles); 2030 projection. & projected \\
+SSB solid-state Li-metal & 350--400 & 675--1000 & \cite{hernandha2025solid} & Section 8, pp. 26-27; Factorial FEST (quasi-solid, Li-metal) $\sim$400 Wh/\allowbreak kg in a 106 Ah cell, >97\% retention after 675 cycles; QuantumScape prototype\ldots & demonstrated (company prototypes) \\
+SSB solid-state Li-metal & 270--280 & nan--500 & \cite{liu2026scaleup} & Table 1, p. 3 (pouch cells >50 Ah: 280 Wh/\allowbreak kg, <500 cycles to 80\%); text pp. 2 and 4 (commercial semi-solid 30 Ah cells, 270 Wh/\allowbreak kg); Cycle\ldots & demonstrated (pouch scale) \\
+SSB solid-state Li-metal & 300--450 & 800--2500 & \cite{hasselwander2023techno} & Table 2, p. 9 (Solid State Battery column: literature 300-450 Wh/\allowbreak kg; 800-1000 and 2500 cycles; expert interviews 350-500 Wh/\allowbreak kg, 300-800\ldots & projected \\
+\end{longtable}

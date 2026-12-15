@@ -1,0 +1,5 @@
+generator,target,high,low
+gemini,A,"optimized, constant-voltage, anode, requiring, buses, vehicle, integrated, forklifts, pouch, traction, cars, cell-level","electrolyte, level, requires, periodic, power, stack, water, external, cycles, hydrogen, ventilation, uninterruptible"
+gemini,B,"anode, optimized, cell-level, requiring, redundant, zero, busbars, integrated, robust, modules, remote, string","electrolyte, external, stack, requires, flow, cycles, exchangers, pump, tanks, plumbing, bipolar, pumps"
+claude,A,"anode, firmware, pouch, modules, cold, liquid, coolant, cathode, review, balances, swelling, constant-voltage","electrolyte, cleaning, hydrogen, alkaline, terminal, negative, string, monoblocs, timer, generous, ventilation, airflow"
+claude,B,"balances, protective, series-parallel, standby, compression, internal, busbars, heating, passively, mains, serves, conductive","thermistor, gauge, adhesive, fuel, laptops, handheld, timer, packs, phones, charger, includes, use"

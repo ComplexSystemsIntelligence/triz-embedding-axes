@@ -1,0 +1,37 @@
+\begin{tabular}{@{}lllccccc@{}}
+\toprule
+Generator & Corpus & Encoder & PCA plane $p$ & \multicolumn{2}{c}{Probe} & \multicolumn{2}{c}{TRIZ axis} \\
+\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+ & & & & $A$ & $B$ & $A$ & $B$ \\
+\midrule
+Gemini & controlled & Gemini-001 & 0.003 & \textbf{0.54} & \textbf{0.46}$^{\dagger}$ & \textbf{0.47} & 0.27$^{\dagger}$ \\
+ &  & Gemini-2 & 0.059 & \textbf{0.56} & \textbf{0.43} & \textbf{0.71} & \textbf{0.49}$^{\dagger}$ \\
+ &  & MPNet & 0.005 & \textbf{0.49} & 0.22 & \textbf{0.46} & 0.19 \\
+ &  & Qwen3-0.6B & 0.087 & \textbf{0.48} & \textbf{0.41} & \textbf{0.58} & 0.19 \\
+\addlinespace[1pt]
+ & masked & Gemini-001 & 0.015 & \textbf{0.61} & \textbf{0.64}$^{\dagger}$ & \textbf{0.61} & 0.24$^{\dagger}$ \\
+ &  & Gemini-2 & 0.161 & \textbf{0.60} & \textbf{0.72}$^{\dagger}$ & \textbf{0.55} & \textbf{0.35}$^{\dagger}$ \\
+ &  & MPNet & 0.024 & \textbf{0.64} & \textbf{0.63}$^{\dagger}$ & \textbf{0.39} & \textbf{0.68}$^{\dagger}$ \\
+ &  & Qwen3-0.6B & 0.144 & \textbf{0.65} & \textbf{0.72}$^{\dagger}$ & \textbf{0.53} & \textbf{0.67}$^{\dagger}$ \\
+\addlinespace[1pt]
+ & stated & Gemini-001 & 0.008 & \textbf{0.66} & \textbf{0.54}$^{\dagger}$ & \textbf{0.77}$^{\dagger}$ & \textbf{0.70}$^{\dagger}$ \\
+ &  & Gemini-2 & 0.047 & \textbf{0.70} & \textbf{0.51}$^{\dagger}$ & \textbf{0.82}$^{\dagger}$ & \textbf{0.72}$^{\dagger}$ \\
+ &  & MPNet & 0.032 & \textbf{0.47} & 0.21 & \textbf{0.44} & 0.09 \\
+ &  & Qwen3-0.6B & 0.016 & \textbf{0.52} & \textbf{0.46} & \textbf{0.64} & \textbf{0.34}$^{\dagger}$ \\
+\addlinespace[1pt]
+Claude & controlled & Gemini-001 & 0.006 & \textbf{0.54} & \textbf{0.43} & \textbf{0.55} & 0.20$^{\dagger}$ \\
+ &  & Gemini-2 & 0.031 & \textbf{0.69} & \textbf{0.41} & \textbf{0.68} & \textbf{0.53}$^{\dagger}$ \\
+ &  & MPNet & 0.007 & \textbf{0.52} & 0.32 & 0.32 & 0.01 \\
+ &  & Qwen3-0.6B & 0.123 & \textbf{0.55} & \textbf{0.50} & 0.32 & $-$0.14 \\
+\addlinespace[1pt]
+ & masked & Gemini-001 & 0.003 & \textbf{0.58} & \textbf{0.47}$^{\dagger}$ & \textbf{0.69} & 0.16 \\
+ &  & Gemini-2 & 0.017 & \textbf{0.62} & \textbf{0.59}$^{\dagger}$ & \textbf{0.71} & 0.25$^{\dagger}$ \\
+ &  & MPNet & 0.019 & \textbf{0.67} & 0.11 & \textbf{0.42} & 0.26 \\
+ &  & Qwen3-0.6B & 0.001 & \textbf{0.63} & 0.22 & 0.19 & 0.16$^{\dagger}$ \\
+\addlinespace[1pt]
+ & stated & Gemini-001 & 0.003 & \textbf{0.60} & \textbf{0.57}$^{\dagger}$ & \textbf{0.62} & \textbf{0.67}$^{\dagger}$ \\
+ &  & Gemini-2 & 0.005 & \textbf{0.71} & \textbf{0.44} & \textbf{0.69} & \textbf{0.85}$^{\dagger}$ \\
+ &  & MPNet & 0.017 & \textbf{0.52} & 0.35 & \textbf{0.41} & 0.26 \\
+ &  & Qwen3-0.6B & 0.133 & \textbf{0.54} & \textbf{0.54}$^{\dagger}$ & 0.10 & \textbf{0.64}$^{\dagger}$ \\
+\bottomrule
+\end{tabular}

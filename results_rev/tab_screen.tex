@@ -1,0 +1,15 @@
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & \multicolumn{2}{c}{Shortlist precision} & \multicolumn{2}{c}{Ineligible picks per shortlist} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Predictor & controlled & names masked & controlled & names masked \\
+\midrule
+Family only & 0.33 & 0.33 & 1.00 & 1.00 \\
+Context only & 0.13 & 0.13 & 1.80 & 1.80 \\
+Names only & 0.32 & 0.32 & 1.15 & 1.15 \\
+TF--IDF & 0.43 & 0.37 & 0.90 & 1.40 \\
+Embedding probe & 0.31 & 0.40 & 1.27 & 0.88 \\
+Embedding probe, context removed & 0.30 & 0.42 & 1.25 & 1.05 \\
+Random ranking & \multicolumn{2}{c}{0.23} & \multicolumn{2}{c}{1.25} \\
+\bottomrule
+\end{tabular}

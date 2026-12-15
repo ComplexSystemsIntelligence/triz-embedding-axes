@@ -1,0 +1,25 @@
+concept,query,scanned,short,not_target,not_exclusive,no_battery_context,no_doi,dup,kept,total_hits
+VRLA,"""valve-regulated lead-acid"" OR ""valve regulated lead acid"" OR VRLA",24,2,0,0,0,2,0,20,80
+PbC,"""lead-carbon"" OR ""lead carbon"" OR UltraBattery",29,8,1,0,0,0,0,20,50
+NiCd,"""nickel-cadmium"" OR ""Ni-Cd"" OR NiCd",53,10,12,2,8,1,0,20,234
+NiMH,"""nickel-metal hydride"" OR ""nickel metal hydride"" OR ""Ni-MH"" OR NiMH",22,1,0,1,0,0,0,20,326
+NiFe,"""nickel-iron battery"" OR ""nickel-iron batteries"" OR ""Ni-Fe battery"" OR ""Ni-Fe batteries"" OR ""iron-nickel battery""",26,5,1,0,0,0,0,20,41
+NiZn,"""nickel-zinc battery"" OR ""nickel-zinc batteries"" OR ""Ni-Zn battery"" OR ""Ni-Zn batteries"" OR ""zinc-nickel battery""",25,3,1,1,0,0,0,20,95
+ZnAir,"""zinc-air"" OR ""Zn-air""",31,10,0,1,0,0,0,20,2792
+ZEBRA,"""sodium-nickel chloride"" OR ""sodium nickel chloride"" OR ""ZEBRA battery"" OR ""sodium metal halide""",26,1,0,5,0,0,0,20,27
+NaS,"""sodium-sulfur battery"" OR ""sodium-sulfur batteries"" OR ""sodium sulphur battery"" OR ""Na-S battery"" OR ""Na-S batteries""",31,3,0,7,0,0,1,20,353
+NaIon,"""sodium-ion battery"" OR ""sodium-ion batteries"" OR ""Na-ion battery"" OR ""Na-ion batteries""",28,5,0,2,0,0,1,20,7022
+VRFB,"""vanadium redox flow"" OR ""all-vanadium"" OR VRFB",24,4,0,0,0,0,0,20,1099
+ZnBr,"""zinc-bromine"" OR ""zinc bromine"" OR ""Zn-Br""",25,5,0,0,0,0,0,20,101
+LiPo,"""lithium polymer battery"" OR ""lithium-polymer battery"" OR ""lithium polymer batteries"" OR ""lithium-ion polymer"" OR ""Li-polymer"" OR LiPo",33,5,0,7,0,1,0,20,446
+LFP,"LiFePO4 OR ""lithium iron phosphate""",27,4,0,2,1,0,0,20,2424
+LMFP,"""lithium manganese iron phosphate"" OR ""manganese iron phosphate"" OR LMFP OR LiMnFePO4 OR LiMn1-xFexPO4",42,4,1,17,3,0,0,17,42
+LMO,"LiMn2O4 OR ""lithium manganese oxide"" OR ""spinel lithium manganese""",44,7,5,4,8,0,0,20,894
+LCO,"LiCoO2 OR ""lithium cobalt oxide""",45,7,5,4,9,0,0,20,1137
+NMC,"NMC OR NCM OR ""nickel manganese cobalt"" OR ""nickel cobalt manganese"" OR LiNi1/3Co1/3Mn1/3O2",31,1,0,6,3,0,1,20,1432
+NMC811,"NMC811 OR NCM811 OR ""Ni-rich NCM"" OR ""Ni-rich NMC"" OR ""nickel-rich NMC"" OR ""nickel-rich NCM"" OR ""high-nickel NCM"" OR LiNi0.8Co0.1Mn0.1O2",44,14,7,2,1,0,0,20,576
+NCA,"NCA OR ""nickel cobalt aluminum"" OR ""nickel cobalt aluminium"" OR LiNi0.8Co0.15Al0.05O2",43,17,2,3,1,0,0,20,592
+LTO,"Li4Ti5O12 OR ""lithium titanate""",70,27,11,4,8,0,0,20,1077
+SiAnode,"""silicon anode"" OR ""silicon anodes"" OR ""Si anode"" OR ""Si anodes"" OR ""silicon-based anode"" OR ""silicon negative electrode""",26,1,0,5,0,0,0,20,1114
+LiS,"""lithium-sulfur"" OR ""lithium sulfur"" OR ""Li-S battery"" OR ""Li-S batteries"" OR ""lithium sulphur""",25,5,0,0,0,0,0,20,7026
+SSB,"""all-solid-state battery"" OR ""all-solid-state batteries"" OR ""solid-state lithium battery"" OR ""solid-state battery"" OR ""solid-state batteries""",32,7,0,5,0,0,0,20,2875

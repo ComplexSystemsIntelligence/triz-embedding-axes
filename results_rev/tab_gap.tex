@@ -1,0 +1,14 @@
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.2cm}>{\raggedright\arraybackslash}p{1.8cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{2.0cm}>{\raggedright\arraybackslash}p{2.0cm}@{}}
+\toprule
+Work & Input text & Unit of evaluation & Reference & Context control & Use \\
+\midrule
+Semantic projection \cite{grand2022semantic} & Pretrained word embeddings of object names & Object word (concept) & Human ratings of object features & None; antonym-pair feature axes & Recovering world knowledge, no design task \\
+PaTRIZ \cite{guarino2022patriz} & Real patent documents & Patent sentences and word spans & Annotated TRIZ contradictions and parameters & None; patents in the wild & TRIZ contradiction mining for solution search \\
+AutoTRIZ \cite{jiang2025autotriz} & User problem statement to LLM & Generated TRIZ solution report & Textbook TRIZ cases & None; relies on LLM pretrained knowledge & Automated TRIZ ideation (BTMS case) \\
+Control-task and amnesic probing \cite{hewitt2019control;elazar2021amnesic} & Contextual embeddings of English sentences & Word tokens and types & Linguistic annotations (POS, dependencies) & Random-label controls; causal property removal & Probe validity, not engineering design \\
+Patent text+KG retrieval \cite{siddharth2022patent} & Patent titles, abstracts, citation and inventor graphs & Patent & Existing patent links (classification, recall) & None reported & Retrieving related patents \\
+Patent KG completion \cite{jiang2024product} & Patent texts & RFBS knowledge-graph entities and relations & RFBS ontology relations & None reported & Product innovation via completed implicit relations \\
+Artifact knowledge from patents \cite{siddharth2026knowledge} & 33,881 patent descriptions & Sentence-level fact triplets; graph motifs & None; descriptive structure analysis & Stratified sample across technology space & Knowledge specification for retrieval and representation \\
+\textit{This study} & Synthetic controlled cards, names-only sentences, real abstracts & Concept (24 chemistries) & Literature-derived ordinal property labels & Feasible-design fixed effects and masking & Ranking/trade-off map for technology screening \\
+\bottomrule
+\end{tabular}

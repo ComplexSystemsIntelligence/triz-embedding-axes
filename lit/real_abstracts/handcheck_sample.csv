@@ -1,0 +1,31 @@
+concept,openalex_id,title,app,level,app_manual,level_manual,note
+VRFB,W2155399117,Recent Advancements in All‐Vanadium Redox Flow Batteries,unspecified,review/other,unspecified,review/other,
+NMC,W3173275921,Lattice Oxygen Instability in Oxide‐Based Intercalation Cathodes: A Case Study of Layered LiNi1/3Co1/3Mn1/3O2,unspecified,material,unspecified,material,
+NiFe,W3038146259,3D Printed Compressible Quasi-Solid-State Nickel–Iron Battery,CE,cell,CE,cell,level borderline cell vs material (3D-printed full device); cell accepted
+NaIon,W2802201175,Sodium‐Ion Battery Materials and Electrochemical Properties Reviewed,GRID,review/other,GRID,review/other,
+NiCd,W3208468376,Cadmium Recovery from Spent Ni-Cd Batteries: A Brief Review,unspecified,review/other,unspecified,review/other,
+NCA,W4412644247,Understanding the Temperature–Induced Decomposition of Commercial Nickel–Cobalt–Aluminum Oxide (LiNi 0.8 Co 0.15 Al 0.05 O 2) Electrodes,unspecified,material,unspecified,material,
+NiZn,W2791572790,Ni‐based Nanostructures as High‐performance Cathodes for Rechargeable Ni−Zn Battery,EV,review/other,EV,review/other,app EV via first-listed generic motivation rule
+LMFP,W4409235724,Modification Strategies for Enhancing the Performance of Lithium Manganese Iron Phosphate Cathodes in Lithium‐Ion Batteries,unspecified,review/other,unspecified,review/other,
+LTO,W2096439798,ULTRATHIN Li 4 Ti 5 O 12 NANOSHEETS AS A HIGH PERFORMANCE ANODE FOR Li -ION BATTERY,unspecified,material,unspecified,material,
+LiS,W2048399545,Li–S batteries: simple approaches for superior performance,unspecified,cell,unspecified,cell,level borderline cell vs material (liquid-cathode cell configuration); cell accepted
+NiFe,W3161247594,High-capacity and high-rate Ni-Fe batteries based on mesostructured quaternary carbon/Fe/FeO/Fe3O4 hybrid material,unspecified,material,unspecified,material,
+NaIon,W3042808548,Hard carbons for sodium-ion batteries and beyond,unspecified,review/other,unspecified,review/other,
+NiCd,W4383371638,Hydrometallurgical valorization of spent Ni-Cd batteries using organic acids as selective leaching agents,unspecified,review/other,unspecified,review/other,
+NiZn,W4407148107,Controllable morphological transformations of nickel metal–organic frameworks for nickel–zinc batteries,unspecified,material,unspecified,material,
+SSB,W3158131203,Pliable Lithium Superionic Conductor for All-Solid-State Batteries,unspecified,material,unspecified,material,
+NiCd,W1562072225,Study of Ni And Cd Bioleaching from Spent Ni-Cd Batteries,unspecified,review/other,unspecified,review/other,
+LCO,W2965828337,Highly Anisotropic Thermal Transport in LiCoO 2,unspecified,material,unspecified,material,
+VRLA,W2106616193,Physics-Based Model of a Valve-Regulated Lead-Acid Battery and an Equivalent Circuit,EV,cell,EV,cell,app EV via first-listed generic motivation rule
+LCO,W3134278413,Operando Monitoring the Insulator–Metal Transition of LiCoO 2,unspecified,material,unspecified,material,
+VRFB,W2734389376,Study on Channel Geometry of All-Vanadium Redox Flow Batteries,unspecified,cell,unspecified,cell,
+SSB,W2889473873,Mechanical properties of sulfide glasses in all-solid-state batteries,unspecified,material,unspecified,material,
+NCA,W3017278284,In situ synthesis of a nickel concentration gradient structure of Ni-rich LiNi 0.8 Co 0.15 Al 0.05 O 2 with promising superior electrochemical properties at high cut-off voltage,unspecified,material,unspecified,material,
+NCA,W4324130853,Best Formulation of Water-Based Slurry Making for Excellent Lithium Nickel Cobalt Aluminum Oxide (LiNi0.8Co0.15Al0.05O2) Performance,unspecified,material,unspecified,material,level borderline material vs cell (cathode slurry formulation); material accepted
+ZnAir,W4402394915,Anode optimization strategies for zinc–air batteries,unspecified,review/other,unspecified,review/other,
+LFP,W2972267633,Eddy current separation for recovering aluminium and lithium-iron phosphate components of spent lithium-iron phosphate batteries,EV,review/other,EV,review/other,app EV via first-listed generic motivation rule (EV market as recycling motivation)
+ZEBRA,W3021412935,"Pressure management and cell design in solid-electrolyte batteries, at the example of a sodium-nickel chloride battery",unspecified,cell,unspecified,cell,
+LMO,W3097456838,Efficient Direct Recycling of Degraded LiMn 2 O 4 Cathodes by One-Step Hydrothermal Relithiation,unspecified,review/other,unspecified,review/other,
+VRFB,W2083290165,Nanorod Niobium Oxide as Powerful Catalysts for an All Vanadium Redox Flow Battery,unspecified,material,unspecified,material,
+NCA,W2529583019,Identifying the Distribution of Al 3+ in LiNi 0.8 Co 0.15 Al 0.05 O 2,unspecified,material,unspecified,material,
+NiFe,W4289101197,Stereolithography of 3D Sustainable Metal Electrodes towards High‐Performance Nickel Iron Battery,CE,material,CE,material,

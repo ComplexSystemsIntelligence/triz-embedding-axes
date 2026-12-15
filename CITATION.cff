@@ -1,6 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite it as below."
-title: "Recovering TRIZ trade-off parameters from text embeddings: code and data"
+title: "Auditing TRIZ trade-off parameters in text embeddings: code and data"
+version: "2.0"
+date-released: "2026-12-15"
 authors:
   - family-names: Abonyi
     given-names: János
