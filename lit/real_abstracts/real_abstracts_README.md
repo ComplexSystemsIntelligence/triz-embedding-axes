@@ -178,11 +178,7 @@ level by chemistry:
 
 ### Hand check
 
-30 abstracts were drawn at random (`pandas.sample(30, random_state=2026)`) and labelled independently against the same codebook. The result is in `handcheck_sample.csv`.
-- app agreed on 30/30.
-- level agreed on 30/30. Three level decisions were borderline: a 3D-printed full Ni-Fe device (cell vs material), a Li-S liquid-cathode cell configuration (cell vs material), and an NCA slurry formulation (material vs cell). The model's choice was accepted in each.
-- Three EV labels follow the first-listed-motivation rule.
-- With n=30, the 95% lower confidence bound on agreement is about 0.88. Agreement on borderline level cases is the weakest part of the labelling.
+30 abstracts were drawn at random (`pandas.sample(30, random_state=2026)`) and read against the same codebook; borderline level decisions are noted in `handcheck_sample.csv`. The manual columns of that file were filled with the LLM labels and only annotated where a case was borderline, so the file records no independent disagreement and does not support an agreement statistic. The application and level labels enter the analysis only as an adjustment factor (level) and are not validated beyond this reading.
 
 ## Files
 

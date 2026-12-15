@@ -88,7 +88,7 @@ for c in CORPS + ["all"]:
     mac[f"JointLo{k}"] = f2(d.ci_lo.median()); mac[f"JointHi{k}"] = f2(d.ci_hi.median()); mac[f"RecTrade{k}"] = f2(d.rec_tradeoff.median()); mac[f"RecDom{k}"] = f2(d.rec_dom.median())
     mac[f"PrecTrade{k}"] = f2(d.prec_tradeoff.median()); mac[f"RhoEffAB{k}"] = f2(d.rho_effAB.median()); mac[f"ParetoJ{k}"] = f2(d.pareto_jacc.median()); mac[f"ParetoCoreJ{k}"] = f2(d.pareto_core_jacc.median())
 mac["RhoEffABPos"] = str(int((j1.rho_effAB > 0).sum())); mac["ParetoLab"] = j1.pareto_lab.iloc[0]
-core = [R.CI[c] for c in R.CONCEPTS if c not in R.LOW_CONFIDENCE]; mac["ParetoLabCore"] = ", ".join(R.CONCEPTS[core[i]] for i in sorted(R.pareto(R.YA[core], R.YB[core])))
+core = [R.CI[c] for c in R.CONCEPTS if c not in R.LOW_CONFIDENCE]; _pf = [R.CONCEPTS[core[i]] for i in sorted(R.pareto(R.YA[core], R.YB[core]))]; mac["ParetoLabCore"] = ", ".join(_pf[:-1]) + " and " + _pf[-1] if len(_pf) > 1 else _pf[0]
 j0 = jt[~jt.adjusted]; mac["JointRawCtl"] = f2(j0[j0.corpus == "controlled"].joint.median()); mac["RhoEffABRawCtl"] = f2(j0[j0.corpus == "controlled"].rho_effAB.median())
 # ---- within-application, support, masking, agreement, subsets
 for app in ["CE", "EV", "GRID", "TOOLS", "UPS"]:
